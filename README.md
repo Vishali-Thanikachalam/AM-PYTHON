@@ -80,8 +80,9 @@ plt.show()
 
 ## Manual Calculation
 
+![WhatsApp Image 2025-10-27 at 17 03 57_d81d08ca](https://github.com/user-attachments/assets/eff70bfe-6483-437c-94a3-e69ecef11db1)
 
-
+![WhatsApp Image 2025-10-27 at 17 03 55_9506190d](https://github.com/user-attachments/assets/0e61cc51-512e-42dc-9992-e9483feb5b42)
 
 ## Result
 
